@@ -1,0 +1,104 @@
+:root {
+  --q-bg-primary: #f5f7fa;
+  --q-bg-secondary: #ffffff;
+  --q-bg-card: #ffffff;
+  --q-border: #dcdfe6;
+  --q-border-hover: #c0c4cc;
+  --q-text-primary: #303133;
+  --q-text-secondary: #606266;
+  --q-text-muted: #909399;
+  --q-accent: #409eff;
+  --q-accent-dim: #409eff22;
+  --q-accent-blue: #409eff;
+  --q-danger: #f56c6c;
+  --q-warning: #e6a23c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: var(--q-bg-primary);
+  color: var(--q-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  height: 100%;
+}
+
+// Scrollbar
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--q-bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--q-border);
+  border-radius: 3px;
+  &:hover {
+    background: var(--q-border-hover);
+  }
+}
+
+// Element Plus overrides
+.el-card {
+  --el-card-bg-color: var(--q-bg-card);
+  border-color: var(--q-border);
+}
+
+.el-table {
+  --el-table-bg-color: var(--q-bg-secondary);
+  --el-table-tr-bg-color: var(--q-bg-secondary);
+  --el-table-header-bg-color: var(--q-bg-primary);
+  --el-table-row-hover-bg-color: #f5f7fa;
+  --el-table-border-color: var(--q-border);
+  --el-table-text-color: var(--q-text-primary);
+  --el-table-header-text-color: var(--q-text-secondary);
+}
+
+.el-input__wrapper {
+  background-color: var(--q-bg-card) !important;
+  box-shadow: 0 0 0 1px var(--q-border) inset !important;
+  &:hover {
+    box-shadow: 0 0 0 1px var(--q-border-hover) inset !important;
+  }
+}
+
+.el-dialog {
+  --el-dialog-bg-color: var(--q-bg-secondary);
+  border: 1px solid var(--q-border);
+  border-radius: 12px;
+}
+
+.el-dialog__title {
+  color: var(--q-text-primary);
+}
+
+.el-form-item__label {
+  color: var(--q-text-secondary) !important;
+}
+
+.el-drawer {
+  --el-drawer-bg-color: var(--q-bg-secondary);
+}
+
+.el-descriptions {
+  --el-descriptions-item-bordered-label-background: var(--q-bg-primary);
+}
+
+// Utility
+.text-accent {
+  color: var(--q-accent);
+}
+
+.text-muted {
+  color: var(--q-text-muted);
+}

@@ -1,0 +1,7 @@
+server_id: 1
+central_server_url: "http://<your-server-ip>"
+agent_port: 9100
+agent_token: "your-agent-token-here"
+heartbeat_interval: 10
+log_file: "/var/log/lxd-agent/agent.log"
+host_ip: ""

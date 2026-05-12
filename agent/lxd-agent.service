@@ -1,0 +1,13 @@
+[Unit]
+Description=LXD Agent Service
+After=network.target lxd.service
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/lxd-agent
+ExecStart=/opt/lxd-agent/venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 9100
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
